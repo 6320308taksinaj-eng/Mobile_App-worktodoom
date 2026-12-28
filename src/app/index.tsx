@@ -19,6 +19,16 @@ export default function Index() {
         <Text>Tasks</Text>
       </Pressable>
       </Link>
+      <Link href="/idcard" asChild>
+      <Pressable style={styles.link}>
+      <Text style={styles.linkText}>10. บัตรนักศึกษา</Text>
+      </Pressable>
+      </Link>
+      <Link href="/checkin" asChild>
+      <Pressable style={styles.link}>
+      <Text style={styles.linkText}>11. เช็กชื่อ</Text>
+      </Pressable>
+      </Link>
     </View>
   );
 }

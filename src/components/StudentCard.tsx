@@ -22,12 +22,15 @@ const styles = StyleSheet.create({
         gap: 12
     },
     card: {
-    backgroundColor: "#fff",
-    padding: 16,
-    borderRadius: 12,
-    elevation: 2,
+      flexDirection:"row",
+      alignItems:"center",
+      gap:14,
+      backgroundColor: "#fff",
+      padding: 16,
+      borderRadius: 12,
+      elevation: 2,
   },
-  name: {
+    name: {
     fontSize: 18,
     fontWeight: "bold",
     color: "#2563eb"
