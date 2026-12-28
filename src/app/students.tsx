@@ -19,7 +19,7 @@ export default function StudentProps() {
   )
 }
 
-const styles = StyleSheet.create({
+const styles = StyleSheet.create({ 
     list: {
         padding: 16,
         gap:12,

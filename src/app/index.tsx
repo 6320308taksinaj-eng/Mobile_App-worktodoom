@@ -9,9 +9,14 @@ export default function Index() {
         <text>Profile</text>
       </Pressable>
       </Link>
-      <Link href="/students">
+      <Link href="/students" asChild>
       <Pressable>
         <Text>Student</Text>
+      </Pressable>
+      </Link>
+      <Link href="/tasks" asChild>
+      <Pressable>
+        <Text>Tasks</Text>
       </Pressable>
       </Link>
     </View>
